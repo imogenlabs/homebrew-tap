@@ -1,28 +1,28 @@
 class EightlyAgent < Formula
   desc "Lightweight Docker management agent for Eight.ly OS"
   homepage "https://eight.ly"
-  version "2.1.1"
+  version "2.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.1/eightly-agent-darwin-arm64"
-      sha256 "2be4e869f2fbd0d5cac1bc866ec23192fb20481bf6f17fd39afccaafe284782a"
+      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.2/eightly-agent-darwin-arm64"
+      sha256 "199b3ecc9d4787e3c31cb2e39731c0a0aef31be1fe31cc823d700b75dc2ff1c3"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.1/eightly-agent-darwin-amd64"
-      sha256 "cae844dee885b839c78075e88d07596f9383fc29a9aa08fd0e80329d14e03106"
+      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.2/eightly-agent-darwin-amd64"
+      sha256 "14a1b401122380c7f415643b1469fa985f4dd52516cd1d98d130cc0962a81d9d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.1/eightly-agent-linux-arm64"
-      sha256 "5ce799acbd7a15d92685fc7b531e61c5994e79a597e51521173f1c7525cb659a"
+      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.2/eightly-agent-linux-arm64"
+      sha256 "cd25382f41d1307c2d69e6853515a6efb41e54cb81ad73282bce9f9291e8693c"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.1/eightly-agent-linux-amd64"
-      sha256 "c7bb55f67da79759e83bd0574968cc78213f4a617effd684bc40f61db4a16838"
+      url "https://github.com/imogenlabs/eightly-agent/releases/download/v2.1.2/eightly-agent-linux-amd64"
+      sha256 "0627fd830030328068c605c2bf176e91e2a730d6507ccf6e6ff0166f8e1bdef2"
     end
   end
 

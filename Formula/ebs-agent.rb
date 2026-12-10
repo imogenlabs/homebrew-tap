@@ -1,28 +1,27 @@
 class EbsAgent < Formula
   desc "Cross-platform backup agent for Eight.ly Backup Server"
   homepage "https://eight.ly"
-  version "0.1.1"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.1.1/ebs-agent-darwin-arm64"
-      sha256 "6fddf62eb0571cd85bfcb74c7673cee37b71f7fe63c6691fc8449b7a1cc1359b"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.3.1/ebs-agent-darwin-arm64"
+      sha256 "6add386d13d7f6d10d1658f6426c58f0715024e424a88b55b01c17fead30c3e9"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.1.1/ebs-agent-darwin-amd64"
-      sha256 "06bd6c41fd4902748e71a8012cc77e7535a67434236e0cf2e99d70a1f9d27ab4"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.3.1/ebs-agent-darwin-amd64"
+      sha256 "df5da1e1f7acac8d3969b516d47a519d26859e20587e7d0f0f20f711edd1b5c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.1.1/ebs-agent-linux-arm64"
-      sha256 "22c129f0a6fe1ae1b3c5564049810f1a9a42424c4ec66c462806bb8cf86a93a6"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.3.1/ebs-agent-linux-arm64"
+      sha256 "aa0f30011ca86ecae6ca883c6f8733a7c596e32f736fbcdd2190a2f70d4d2680"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.1.1/ebs-agent-linux-amd64"
-      sha256 "1d5ddfcb2be6319e3305e19d4af56cf947e7477b24999800e108c2b90018e5ea"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.3.1/ebs-agent-linux-amd64"
+      sha256 "075a3b17959753bb8503ab370881d20372e17f4b3c6bce27c5f854ea95f624da"
     end
   end
 

@@ -59,7 +59,6 @@ def main():
     FORMULA.write_text(f'''class EbsAgent < Formula
   desc "Cross-platform backup agent for Eight.ly Backup Server"
   homepage "https://eight.ly"
-  version "{tag.lstrip("v")}"
   license "AGPL-3.0-or-later"
 
 {platform("on_macos", "darwin")}{platform("on_linux", "linux")}  def install

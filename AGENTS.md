@@ -16,6 +16,10 @@ brew test imogenlabs/tap/<formula>
 brew audit --strict --online imogenlabs/tap/<formula>
 ```
 
+Commit a formula change before testing it: tapping a checkout clones it, so only committed
+changes are tested. When a change keeps the same version, use `brew reinstall` instead of
+`brew install`, or the old installation is what gets tested.
+
 Run them on a machine where Homebrew is allowed, before saying a formula change works, and
 paste the real output. Where it is not allowed, say "could not check", not "works".
 

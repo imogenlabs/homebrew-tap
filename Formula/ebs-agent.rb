@@ -5,23 +5,23 @@ class EbsAgent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.4.1/ebs-agent-darwin-arm64"
-      sha256 "faa8f74e91a2127ae320f6f853eb59f0e32b2bfb42a711edb927d03f10a79f6b"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.5.0/ebs-agent-darwin-arm64"
+      sha256 "639b50360ce39421ffc742acb6627626397536606838297d4e5c77eb7730b54a"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.4.1/ebs-agent-darwin-amd64"
-      sha256 "17dfd261c470585cc7662e086e1c0e533898ecf722fc38246754d70c0e71f6dc"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.5.0/ebs-agent-darwin-amd64"
+      sha256 "5e02a6faf2836a091263f7515f2ab882e07b4195b6bf683794f009202e3fcd44"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.4.1/ebs-agent-linux-arm64"
-      sha256 "6fbd2635819aba997434a657e1674107a615d0ce2ccbfab526914dd4fddb50c7"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.5.0/ebs-agent-linux-arm64"
+      sha256 "cd25ec641da7abb935193f5b0afd5f5f7267fbe6636b0f9bb487c7fdddf7e136"
     end
     on_intel do
-      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.4.1/ebs-agent-linux-amd64"
-      sha256 "fa38e975add54dabb4d0527ff52912dbacf0af104817102f0be065bb49f38ec9"
+      url "https://github.com/imogenlabs/eightly-backup-server/releases/download/v0.5.0/ebs-agent-linux-amd64"
+      sha256 "fa4143cddca326d1c2981f811e4286e136f210eb8ba69bd66201392aa913c4bf"
     end
   end
 

@@ -5,23 +5,23 @@ class Keen < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/imogenlabs/keen/releases/download/v1.9.0/keen_darwin_arm64.tar.gz"
-      sha256 "8ade4379761d5051fc754247028fedf5fa578f400dabfe829c697a0398e4794f"
+      url "https://github.com/imogenlabs/keen/releases/download/v1.9.1/keen_darwin_arm64.tar.gz"
+      sha256 "71777a491f733ba44cb00fdb5b3b485fe395cac1aa4e565b14f88a0cc24cab9d"
     end
     on_intel do
-      url "https://github.com/imogenlabs/keen/releases/download/v1.9.0/keen_darwin_amd64.tar.gz"
-      sha256 "34e8109c9f40734c73a4b0628588a7b1c25e73ec25b0744bc8017a798503121d"
+      url "https://github.com/imogenlabs/keen/releases/download/v1.9.1/keen_darwin_amd64.tar.gz"
+      sha256 "42a7e49796f7bfbef557c93cc9dae66aee7fbcae6803bc33542b16590e6c6490"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/imogenlabs/keen/releases/download/v1.9.0/keen_linux_arm64.tar.gz"
-      sha256 "570c85ed919368896c6f9116fb84e12e123375c74b4f90368553379e5f838297"
+      url "https://github.com/imogenlabs/keen/releases/download/v1.9.1/keen_linux_arm64.tar.gz"
+      sha256 "14239303e00a9c3c39208b48562306dd08f18ea49669ad6d6847ac4344a7d171"
     end
     on_intel do
-      url "https://github.com/imogenlabs/keen/releases/download/v1.9.0/keen_linux_amd64.tar.gz"
-      sha256 "f2758e3ee4f8f616ac7dff71c57920c6942a0e972774ecf4c8f29cc669085f33"
+      url "https://github.com/imogenlabs/keen/releases/download/v1.9.1/keen_linux_amd64.tar.gz"
+      sha256 "bafacbf2e85e1a94d8b35577491f864c617d4bb8e3be827a8e7ca24588a57eb4"
     end
   end
 
